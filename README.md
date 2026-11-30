@@ -2,7 +2,7 @@
 
 My personal portfolio website as a BS Information Technology student at Cavite State University – Bacoor City Campus and aspiring **UI/UX Designer**. It shows my projects, technical skills, resume, certificates, and contact details.
 
-- **Live site:** _add your deployed link here_
+- **Live site:** https://argetekim-argte.github.io/2026portfolio/
 - **GitHub:** https://github.com/argetekim-argte
 - **LinkedIn:** https://www.linkedin.com/in/alea-kim-tipay-5001a1453
 
