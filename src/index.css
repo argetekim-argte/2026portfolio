@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Mulish:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+body {
+  background-color: #F3EEE4;
+  color: #2B2B2B;
+  font-family: 'Mulish', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Libre Baskerville', serif;
+}
